@@ -1,0 +1,6 @@
+# IDE settings
+.venv
+.idea
+
+# Database
+/instance
