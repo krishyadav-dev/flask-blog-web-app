@@ -10853,3 +10853,8 @@ header.masthead .post-heading .meta a {
   color: #ee6f57;
   text-align: center;
 }
+
+/* hide CKEditor 4 version warning */
+.cke_notification.cke_notification_warning {
+  display: none;
+}
