@@ -165,7 +165,7 @@ def show_post(post_id):
 
         db.session.add(new_comment)
         db.session.commit()
-    return render_template("post.html", post=requested_post, form=comment_form, current_user=current_user)
+    return render_template("post.html", post=requested_post, form=comment_form, current_user=current_user, logged_in=current_user.is_authenticated)
 
 
 # DONE: Use a decorator so only an admin user can create a new post
