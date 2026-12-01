@@ -1,8 +1,9 @@
-# IDE settings
-.venv
+# Pycharm
 .idea
 
 # Database
 /instance
 
+# Environments
 .env
+.venv
