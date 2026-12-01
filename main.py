@@ -10,7 +10,6 @@ from sqlalchemy.orm import relationship, DeclarativeBase, Mapped, mapped_column
 from sqlalchemy import Integer, String, Text
 from functools import wraps
 from werkzeug.security import generate_password_hash, check_password_hash
-from dotenv import load_dotenv
 
 # Import your forms from the forms.py
 from forms import CreatePostForm, RegisterForm, LoginForm, CommentForm
@@ -19,8 +18,6 @@ from forms import CreatePostForm, RegisterForm, LoginForm, CommentForm
 if not hasattr(flask, "_request_ctx_stack"):
     flask._request_ctx_stack = None
 from flask_gravatar import Gravatar
-
-load_dotenv()
 app = Flask(__name__)
 app.config['SECRET_KEY'] = os.environ.get('FLASH_KEY')
 ckeditor = CKEditor(app)
